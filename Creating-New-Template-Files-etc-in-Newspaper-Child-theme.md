@@ -8,6 +8,7 @@
 
     3.      Create a new template file that uses the loop, header and footer 
             syntax from the Newspaper Child theme in addition to the newly created ACF fields
+            ex. https://www.diffchecker.com/aFZTnsZ2
 
     4.      Upload the newly created template to the root of the Newspaper Child theme
 
