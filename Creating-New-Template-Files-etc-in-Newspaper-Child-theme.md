@@ -18,7 +18,7 @@
             create a page with-in Wordpress for the front end form to live in. 
 
     7.      The above can be done by creating a new page with-in Wordpress. Afterwards you simply 
-            assign the new page to the new 
+            assign the new page to the new form template.
 
     8.      If an archive is needed for the new Custom Taxonomy : Go into CPT UI and set the Custom 
             Taxonomy setting for Has Archive to True. A custom archive template can be uploaded to 
