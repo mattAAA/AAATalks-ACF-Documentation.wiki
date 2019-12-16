@@ -1,4 +1,6 @@
 
+# Process for Creating New Custom Post Type(s), Template Files in TagDiv Newspaper Child theme:
+
     1.      Create ACF Fields, CPT Groups
 
     2.      Create, Register Taxonomy code in functions.php in the root of the Newspaper Child theme
